@@ -19,7 +19,7 @@
     "build": "tsx"
   },
   "dependencies": {
-    "@github/copilot-sdk": "^0.1.22",
+    "@microsoft/copilot-sdk": "2.0.4",
     "chrome-remote-interface": "^0.34.0",
     "postject": "^1.0.0-alpha.6",
     "puppeteer": "^24.37.4"
