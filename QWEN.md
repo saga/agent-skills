@@ -74,7 +74,7 @@ description: "技能的简短描述"
 ### 导入规范
 ```typescript
 // ✅ 推荐
-import { CopilotClient } from "@github/copilot-sdk";
+import { CopilotClient } from "@microsoft/copilot-sdk";
 import { SomeType } from "./types.js";
 
 // ❌ 避免
@@ -114,7 +114,7 @@ try {
 ```json
 {
   "dependencies": {
-    "@github/copilot-sdk": "^0.1.22"
+    "@microsoft/copilot-sdk": "2.0.4"
   },
   "devDependencies": {
     "@types/node": "^25.2.1",
