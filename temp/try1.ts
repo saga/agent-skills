@@ -1,6 +1,6 @@
 import { CopilotClient } from "@microsoft/copilot-sdk";
 
-const client = new CopilotClient();
+const client = new CopilotClient({ mode: "coding-agent" });
 const session = await client.createSession({ model: "gpt-4.1" });
 
 const response = await session.sendAndWait({ prompt: "What is 2 + 2?" });
